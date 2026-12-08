@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>정보가 청년을 따라가는 행정 · 허욱 포트폴리오</title>
+<meta name="description" content="흩어진 청년 취업지원정책, AI로 한 번에 잇는 행정 제안 · AI활용 행정세미나 기말 포트폴리오">
+<meta property="og:title" content="정보가 청년을 따라가는 행정">
+<meta property="og:description" content="흩어진 청년 취업지원정책, AI로 한 번에 잇는 행정 제안">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--bg:#0B1220;--card:#141C33;--card2:#1A2442;--line:#293045;--lime:#D4FF3D;--text:#F6F3EC;--sub:#B9C0D0;--red:#FF7A7A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--text);font-family:'Pretendard Variable',Pretendard,system-ui,sans-serif;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* 상단 메뉴 */
+nav{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;align-items:center;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav b{color:var(--lime);font-weight:900;margin-right:10px;white-space:nowrap}
+nav a{white-space:nowrap;text-decoration:none;color:var(--sub);font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px}
+nav a:hover,nav a:focus-visible{background:var(--card);color:var(--text)}
+
+/* 첫 화면 */
+header{padding:72px 0 48px}
+.eye{display:inline-block;background:var(--lime);color:var(--bg);font-weight:800;font-size:14px;padding:4px 12px;border-radius:999px}
+h1{font-size:clamp(34px,6.4vw,64px);line-height:1.18;margin:20px 0 14px;text-wrap:balance}
+.promise{font-size:clamp(18px,2.4vw,23px);color:var(--sub);max-width:760px;text-wrap:pretty}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;color:var(--sub);font-size:15px}
+.meta span b{color:var(--text);margin-left:6px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:12px 20px;border-radius:12px;border:2px solid var(--lime)}
+.btn.pri{background:var(--lime);color:var(--bg)}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px)}
+
+/* 공통 */
+section{padding:44px 0;border-top:1px solid var(--line)}
+.kick{color:var(--lime);font-weight:800;font-size:14px;letter-spacing:.04em}
+h2{font-size:clamp(24px,3.4vw,34px);line-height:1.3;margin:6px 0 10px;text-wrap:balance}
+.lead{color:var(--sub);font-size:17px;max-width:820px;margin-bottom:22px}
+h3{font-size:19px;margin-bottom:8px}
+.card{background:var(--card);border-radius:16px;padding:22px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.call{margin-top:18px;background:var(--card2);border-left:5px solid var(--lime);border-radius:12px;padding:14px 18px;font-weight:700}
+.call b{color:var(--lime)}
+.note{color:var(--sub);font-size:14px;margin-top:10px}
+ul.dot{list-style:none}
+ul.dot li{position:relative;padding-left:18px;margin:6px 0}
+ul.dot li::before{content:"";position:absolute;left:2px;top:.7em;width:7px;height:7px;border-radius:50%;background:var(--lime)}
+ul.x li::before{background:var(--red)}
+.tag{display:inline-block;font-size:12px;font-weight:800;color:var(--bg);background:var(--lime);border-radius:6px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+.tag.gray{background:#4A5470;color:var(--text)}
+
+/* 핵심 메시지 */
+.big{font-size:clamp(24px,3.8vw,40px);font-weight:900;line-height:1.35;text-wrap:balance}
+.big em{font-style:normal;color:var(--lime)}
+.msg{display:flex;gap:14px;align-items:flex-start}
+.msg u{text-decoration:none;flex:none;width:36px;height:36px;border-radius:50%;background:var(--lime);color:var(--bg);font-weight:900;display:grid;place-items:center}
+
+/* 흐름 */
+.road{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;counter-reset:r}
+.road .card{border-top:5px solid var(--lime)}
+.road .no{font-size:13px;color:var(--lime);font-weight:800}
+.road a{display:inline-block;margin-top:8px;font-weight:800;color:var(--lime);text-decoration:none}
+
+/* 표 */
+.tw{overflow-x:auto;border-radius:14px}
+table{width:100%;border-collapse:collapse;min-width:640px;background:var(--card)}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--lime);color:var(--bg);font-weight:900}
+tbody th{color:var(--lime);white-space:nowrap}
+
+/* 숫자 */
+.stat{text-align:center}
+.stat .n{white-space:nowrap;font-size:clamp(30px,3.8vw,44px);font-weight:900;color:var(--lime);line-height:1.2}
+.stat h3{margin:6px 0 4px}
+.stat p{color:var(--sub);font-size:14px}
+
+/* 단계 */
+.steps{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+.step{flex:1 1 180px;background:var(--lime);color:var(--bg);border-radius:14px;padding:16px;text-align:center;font-weight:900;position:relative}
+.step span{display:block;font-weight:600;font-size:14px;margin-top:4px}
+.step.dim{background:var(--card2);color:var(--text);border:1px solid var(--line)}
+.step.dim span{color:var(--sub)}
+
+/* 비교 */
+.bad{border-top:5px solid var(--red)}
+.bad h3{color:var(--red)}
+.good{border-top:5px solid var(--lime)}
+.good h3{color:var(--lime)}
+
+/* 연표 */
+.tline{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;position:relative}
+.tnode{background:var(--card);border-radius:14px;padding:18px;position:relative}
+.tnode .when{color:var(--lime);font-weight:900;font-size:20px}
+.tnode.future{border:2px dashed var(--lime);background:transparent}
+
+/* 자료 */
+.item{display:flex;flex-direction:column;gap:6px;min-height:140px;text-decoration:none;border-top:5px solid var(--lime)}
+.item b{font-size:20px}
+.item span{color:var(--sub)}
+.item i{font-style:normal;font-weight:800;color:var(--lime);margin-top:auto}
+a.item:hover,a.item:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.item.off{border-top:5px dashed #777}
+.item.off i{color:var(--sub)}
+
+/* 출처 */
+.src{columns:2 320px;column-gap:28px;font-size:14px;color:var(--sub)}
+.src li{break-inside:avoid;margin:0 0 8px 18px}
+.src a{color:var(--sub)}
+.src a:hover{color:var(--lime)}
+
+footer{padding:56px 0 72px;text-align:center;border-top:1px solid var(--line)}
+.slogan{font-size:clamp(24px,4.2vw,38px);font-weight:900;text-wrap:balance}
+.slogan em{font-style:normal;color:var(--lime)}
+footer small{display:block;color:var(--sub);margin-top:12px}
+
+/* 나타나는 효과 */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rv.on{opacity:1;transform:none}
+.grid>.rv:nth-child(2),.steps>.rv:nth-child(2),.tline>.rv:nth-child(2){transition-delay:.12s}
+.grid>.rv:nth-child(3),.steps>.rv:nth-child(3),.tline>.rv:nth-child(3){transition-delay:.24s}
+.grid>.rv:nth-child(4),.steps>.rv:nth-child(4),.tline>.rv:nth-child(4){transition-delay:.36s}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
+@media print{nav{display:none}.rv{opacity:1;transform:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+
+<nav aria-label="페이지 목차"><div class="wrap">
+<b>허욱 포트폴리오</b>
+<a href="#msg">핵심 메시지</a>
+<a href="#flow">흐름</a>
+<a href="#s1">① 정책 소개</a>
+<a href="#s2">② 문제</a>
+<a href="#s3">③ AI 활용</a>
+<a href="#s4">④ 미래·제안</a>
+<a href="#files">자료</a>
+<a href="#refs">출처</a>
+</div></nav>
+
+<header><div class="wrap">
+<span class="eye">AI활용 행정세미나 · 기말 포트폴리오</span>
+<h1>정보가 청년을 따라가는 행정</h1>
+<p class="promise">청년 취업지원정책은 많지만 기관마다 흩어져 있어 민원인에게는 너무 복잡합니다. 이 포트폴리오는 그 복잡함을 AI로 줄이는 방법을 분석하고, 직접 설계한 에이전트와 행정 제안으로 정리했습니다.</p>
+<div class="meta">
+<span>발표자<b>허욱 · 가천대학교</b></span>
+<span>주제<b>청년 취업지원정책</b></span>
+<span>현장<b>성남시</b></span>
+<span>기준<b>2026년 공식 자료</b></span>
+</div>
+<div class="btns">
+<a class="btn pri" href="slides.html">웹슬라이드 12장 열기 →</a>
+<a class="btn" href="#msg">핵심 메시지 보기</a>
+</div>
+</div></header>
+
+<main>
+
+<!-- 핵심 메시지 -->
+<section id="msg"><div class="wrap">
+<p class="kick">핵심 메시지</p>
+<p class="big rv">AI가 <em>확인</em>하고, 데이터가 <em>연결</em>하고,<br>사람은 <em>청년 곁</em>에 선다</p>
+<div class="grid g3" style="margin-top:26px">
+<div class="card msg rv"><u>1</u><div><h3>문제</h3><p>정책도 예산도 많지만, 기관마다 흩어져 있고 서류도 따로 내야 해서 민원인은 어디서부터 시작할지 모른다.</p></div></div>
+<div class="card msg rv"><u>2</u><div><h3>해결</h3><p>AI 길잡이가 맞는 제도를 한 번에 안내하고, 한 번 동의로 기관 사이 정보와 이력이 이어지게 한다.</p></div></div>
+<div class="card msg rv"><u>3</u><div><h3>역할</h3><p>반복 확인은 AI에 맡기고, 공무원은 공감·예외 판단·설명과 책임에 집중한다.</p></div></div>
+</div>
+</div></section>
+
+<!-- 흐름 -->
+<section id="flow"><div class="wrap">
+<p class="kick">포트폴리오 흐름</p>
+<h2>정책 소개 → 문제 → AI 활용 → 미래·제안</h2>
+<p class="lead">웹슬라이드 12장은 아래 네 단계로 이어집니다. 각 카드를 누르면 해당 설명으로 이동합니다.</p>
+<div class="road">
+<div class="card rv"><p class="no">① 슬라이드 2</p><h3>정책 소개</h3><p>청년 고용정책 5가지를 담당 기관·대상·지원으로 한눈에 정리</p><a href="#s1">자세히 →</a></div>
+<div class="card rv"><p class="no">② 슬라이드 3~5</p><h3>문제</h3><p>흩어진 창구, 기관마다 따로 내는 서류, 민원인이 느끼는 복잡함</p><a href="#s2">자세히 →</a></div>
+<div class="card rv"><p class="no">③ 슬라이드 6~8</p><h3>AI 활용</h3><p>AI로 줄이는 방법, '청년 취업지원 길잡이' 에이전트 설계와 검증</p><a href="#s3">자세히 →</a></div>
+<div class="card rv"><p class="no">④ 슬라이드 9~12</p><h3>미래·제안</h3><p>신청을 기다리지 않는 행정, 통합 플랫폼, AI와 공무원의 분업</p><a href="#s4">자세히 →</a></div>
+</div>
+</div></section>
+
+<!-- ① 정책 소개 -->
+<section id="s1"><div class="wrap">
+<p class="kick">① 정책 소개</p>
+<h2>청년 고용정책, 이미 많다</h2>
+<p class="lead">중앙정부와 성남시가 운영하는 대표 청년 취업지원 제도입니다. 금액과 요건은 2026년 기준입니다.</p>
+<div class="tw rv"><table>
+<thead><tr><th>정책</th><th>담당</th><th>대상</th><th>주요 지원</th><th>2027년 변화 (계획)</th></tr></thead>
+<tbody>
+<tr><th>국민취업지원제도</th><td>고용노동부 · 고용센터</td><td>15~34세 청년 등 구직자</td><td>구직촉진수당 월 60만 원 × 6개월, 취업지원서비스 최대 1년</td><td>청년첫취업지원제도 신설, 월 65만 원</td></tr>
+<tr><th>청년도전지원사업</th><td>고용노동부 · 참여 지자체</td><td>18~34세 구직단념 청년</td><td>단기·중기·장기 과정, 최대 350만 원</td><td>청년성장프로젝트와 통합</td></tr>
+<tr><th>국민내일배움카드</th><td>고용노동부 · 고용24</td><td>실업자·재직자 등</td><td>직업훈련비 지원</td><td>K-뉴딜 아카데미 등 일경험 확대</td></tr>
+<tr><th>청년일자리도약장려금</th><td>고용노동부 · 민간 운영기관</td><td>정규직 채용 기업과 15~34세 청년</td><td>기업 인건비, 비수도권 청년 근속 인센티브(2년 최대 720만 원)</td><td>수도권 취업 청년도 최대 480만 원</td></tr>
+<tr><th>성남시 청년 지원</th><td>성남시 · 성남청년다해</td><td>19~39세 성남 미취업 청년</td><td>1:1 취업 컨설팅, 응시료 최대 100만 원, 면접 정장 대여</td><td>—</td></tr>
+</tbody></table></div>
+<div class="call rv"><b>핵심:</b> 2027년 청년 성장단계별 종합투자는 43.3조 원(정부안), 고용노동부 청년일자리 예산은 2.6조 → 3.3조 원. 정책도 예산도 부족하지 않다.</div>
+</div></section>
+
+<!-- ② 문제 -->
+<section id="s2"><div class="wrap">
+<p class="kick">② 문제</p>
+<h2>민원인에게는 너무 복잡하다</h2>
+<p class="lead">지원은 많지만, 청년(민원인)은 "나에게 맞는 게 뭔지, 어디서 신청하는지"부터 막힙니다.</p>
+
+<div class="grid g4">
+<div class="card stat rv"><div class="n cnt" data-to="282" data-suf="개">282개</div><h3>청년정책 과제</h3><p>제2차 청년정책 기본계획(2026~2030)</p></div>
+<div class="card stat rv"><div class="n cnt" data-to="6000" data-grp="1" data-suf="종">6,000종</div><h3>안내 대상 공공서비스</h3><p>정부24 혜택알리미 기준(전 분야)</p></div>
+<div class="card stat rv"><div class="n cnt" data-to="5" data-suf="곳">5곳</div><h3>따로 찾는 대표 창구</h3><p>고용24·정부24·복지로·성남청년다해·대학센터</p></div>
+<div class="card stat rv"><div class="n cnt" data-to="4" data-suf="가지">4가지</div><h3>서로 다른 대상 나이</h3><p>15~34 · 18~34 · 18~39 · 19~39세</p></div>
+</div>
+
+<h3 style="margin-top:34px">문제 1. 기관마다 흩어진 정책과 창구</h3>
+<div class="grid g2" style="margin-top:10px">
+<div class="card rv"><ul class="dot">
+<li><b>고용24</b> – 국민취업지원제도, 내일배움카드, 도약장려금</li>
+<li><b>고용센터</b> – 국민취업지원제도 상담과 수급자격 결정</li>
+<li><b>성남청년다해</b> – 성남시 컨설팅, 응시료, 정장 대여</li>
+<li><b>정부24 · 복지로</b> – 맞춤 혜택 알림, 복지 서비스</li>
+<li><b>대학일자리플러스센터</b> – 재학생·졸업생 취업 상담</li>
+</ul></div>
+<div class="card rv"><h3>정부도 인정한 문제</h3><p>고용노동부는 기존 청년정책이 <b>개별 사업 중심</b>으로 추진되어 청년이 필요한 지원을 제때 찾고 활용하기 어려웠다고 밝혔습니다(2026.8.28).</p><p class="note">성남에서도 시 사업, 지청 사업, 재단 사업이 나뉘어 있고 사업마다 대상 나이가 다릅니다.</p></div>
+</div>
+
+<h3 style="margin-top:34px">문제 2. 기관마다 따로 확인, 따로 서류 <span class="tag gray">예시</span></h3>
+<p class="note" style="margin-bottom:12px">청년 A가 여러 지원을 받으려 할 때 거치는 과정을 예로 들었습니다.</p>
+<div class="steps">
+<div class="step dim rv">고용센터<span>국취제 신청, 소득·재산 확인</span></div>
+<div class="step dim rv">성남시<span>컨설팅 신청, 거주·미취업 다시 증명</span></div>
+<div class="step dim rv">훈련기관<span>내일배움카드 신청, 이력 다시 설명</span></div>
+<div class="step dim rv">취업 후<span>기업과 청년이 근속을 따로 증명</span></div>
+</div>
+<div class="call rv"><b>결과:</b> 같은 정보를 기관마다 반복 제출하고, 상담 이력도 이어지지 않아 기관이 바뀔 때마다 처음부터 다시 시작한다.</div>
+</div></section>
+
+<!-- ③ AI 활용 -->
+<section id="s3"><div class="wrap">
+<p class="kick">③ AI 활용</p>
+<h2>AI로 이 어려움을 줄여 보자</h2>
+<div class="grid g2">
+<div class="card bad rv"><h3>✕ 지금</h3><ul class="dot x">
+<li>기관마다 정책을 따로 찾기</li>
+<li>기관마다 서류를 따로 발급</li>
+<li>기관을 옮길 때마다 상담 처음부터</li>
+</ul></div>
+<div class="card good rv"><h3>✓ AI 활용 후</h3><ul class="dot">
+<li>AI 길잡이가 한 번에 맞춤 안내</li>
+<li>행정정보 공동이용으로 서류 없이 확인</li>
+<li>한 번 동의로 이력과 상담 연결</li>
+</ul></div>
+</div>
+<div class="call rv"><b>이미 시작된 변화:</b> 행정서비스 1,658개 서류 간소화 완료, 행정정보 공동이용 181종(2026), 혜택알리미 자동 신청 시범(2026.12.1~).</div>
+
+<h3 style="margin-top:36px">직접 설계한 에이전트: '청년 취업지원 길잡이'</h3>
+<p class="note" style="margin-bottom:14px">성남시 청년에게 중앙정부·성남시 취업지원 제도를 쉽게 안내하는 상담 보조원</p>
+<div class="steps">
+<div class="step rv">① 상황 확인<span>나이·거주지·취업 경험 묻기</span></div>
+<div class="step rv">② 맞춤 추천<span>제도 2~3개와 추천 이유</span></div>
+<div class="step rv">③ 근거 표시<span>"2026년 기준" 표시와 출처</span></div>
+<div class="step rv">④ 기관 연결<span>고용24 · ☎1350으로 최종 확인</span></div>
+</div>
+<div class="grid g3" style="margin-top:14px">
+<div class="card rv"><h3>대상</h3><p>성남시에 사는 18~39세 미취업 청년, 그리고 이들을 상담하는 신규 공무원</p></div>
+<div class="card rv"><h3>하지 않는 일</h3><ul class="dot x">
+<li>이름·주민등록번호·연락처 묻기</li>
+<li>"선정됩니다"처럼 자격 확정</li>
+<li>근거 없는 금액·제도 지어내기</li>
+<li>위기 신호 시 정책 안내 대신 전문기관 연결</li>
+</ul></div>
+<div class="card rv"><h3>답변 형식</h3><ul class="dot">
+<li>한 줄 요약</li>
+<li>추천 제도 표 (받을 수 있는 것 · 신청 방법)</li>
+<li>주의할 점</li>
+<li>출처</li>
+</ul></div>
+</div>
+
+<h3 style="margin-top:36px">테스트 질문과 검증 포인트</h3>
+<div class="tw rv" style="margin-top:10px"><table>
+<thead><tr><th>테스트 질문</th><th>확인할 점</th></tr></thead>
+<tbody>
+<tr><th>"26살, 졸업 후 1년째 집에만 있어요"</th><td>청년도전지원사업·국민취업지원제도를 안내하되, 자격은 확정하지 않는가</td></tr>
+<tr><th>"성남 사는 30살, 토익 응시료 지원?"</th><td>성남시 19~39세 미취업 청년, 최대 100만 원을 정확히 안내하는가</td></tr>
+<tr><th>"중소기업 정규직, 저한테 주는 지원금?"</th><td>성남은 수도권형이라 2026년 청년 본인 인센티브가 어렵다는 점을 말하는가</td></tr>
+<tr><th>"구직촉진수당 얼마예요?"</th><td>옛 자료의 월 50만 원이 아니라 2026년 월 60만 원으로 답하는가</td></tr>
+</tbody></table></div>
+
+<h3 style="margin-top:36px">자료 검증: AI와 자료를 그대로 믿지 않기</h3>
+<div class="grid g3" style="margin-top:10px">
+<div class="card rv"><h3>구직촉진수당</h3><p><span style="color:var(--red)">✕ 월 50만 원</span> (2025년 이전 자료·AI 답변)</p><p><span style="color:var(--lime)">✓ 2026년 1월부터 월 60만 원</span>, 2027년 계획 월 65만 원</p></div>
+<div class="card rv"><h3>청년도전지원사업 인원</h3><p><span style="color:var(--red)">✕ "전국 156명"</span> (블로그)</p><p><span style="color:var(--lime)">✓ 2026년 약 1만 4천 명 규모</span> – 한 지자체 인원을 전국으로 잘못 씀</p></div>
+<div class="card rv"><h3>도약장려금 수도권</h3><p><span style="color:var(--red)">✕ "수도권은 0원"</span> (블로그)</p><p><span style="color:var(--lime)">✓ 수도권형은 기업 중심 지원</span>, 청년 인센티브는 비수도권 중심</p></div>
+</div>
+<div class="call rv"><b>검증 원칙:</b> 1차 자료 우선(보도자료·복지로·고용24·법령) · 날짜 확인 · 나이와 기준 확인 · 두 자료가 다르면 둘 다 적고 공식 자료 표시</div>
+</div></section>
+
+<!-- ④ 미래·제안 -->
+<section id="s4"><div class="wrap">
+<p class="kick">④ AI의 미래 · 제안</p>
+<h2>신청을 기다리지 않는 행정으로</h2>
+<p class="lead">행정은 국민이 찾아와 신청하기를 기다리는 방식에서, 흩어진 정보를 연결해 정부가 먼저 찾아가는 방식으로 바뀔 것입니다.</p>
+<div class="tline">
+<div class="tnode rv"><p class="when">2024.7</p><p>고용24로 고용 서비스 누리집 통합</p></div>
+<div class="tnode rv"><p class="when">2026.12</p><p>혜택알리미 자동 신청 시범 – 동의하면 시스템이 신청을 대신</p></div>
+<div class="tnode rv"><p class="when">2027</p><p>동의한 청년 1만 5천 명에게 정부가 직접 연락 <span class="tag gray">계획</span></p></div>
+<div class="tnode future rv"><p class="when">2030</p><p>자격이 확인되면 정부가 먼저 연락하는 청년 취업지원 <span class="tag">나의 전망</span></p></div>
+</div>
+<div class="call rv"><b>근거:</b> 인공지능 기본계획(2026~2028)도 '복지 신청주의 탈피'를 과제로 삼았다.</div>
+
+<h3 style="margin-top:36px">제안: 한 번 동의, 끝까지 연결하는 청년 고용 통합 플랫폼</h3>
+<div class="steps" style="margin-top:10px">
+<div class="step rv">통합 프로필<span>한 번 동의로 고용·소득·훈련 이력 연결</span></div>
+<div class="step rv">자동 판정<span>맞는 제도를 먼저 안내·신청</span></div>
+<div class="step rv">공동 사례관리<span>고용센터·행정복지센터가 함께</span></div>
+<div class="step rv">특화 AI 상담 보조<span>길잡이 에이전트를 내부망에서 확장</span></div>
+</div>
+<div class="grid g3" style="margin-top:14px">
+<div class="card rv"><h3>1단계 · 시범</h3><p>성남처럼 고용·복지 협력망이 있는 지역에서 고용센터 + 시청 + 청년센터 3개 기관 연계</p></div>
+<div class="card rv"><h3>2단계 · 확대</h3><p>중앙과 지자체 청년 고용 사업 전체의 자격 자동 판정</p></div>
+<div class="card rv"><h3>3단계 · 원스톱</h3><p>주거·금융·심리 지원까지 넓힌 '청년 원스톱 플랫폼'</p></div>
+</div>
+
+<h3 style="margin-top:36px">AI와 공무원의 분업</h3>
+<div class="tw rv" style="margin-top:10px"><table>
+<thead><tr><th>업무</th><th>AI가 맡는 일</th><th>사람이 맡는 일</th></tr></thead>
+<tbody>
+<tr><th>정책 안내</th><td>24시간 맞춤 안내</td><td>판정 이유 설명, 이의 듣기</td></tr>
+<tr><th>서류·자격 확인</th><td>요건 1차 판정</td><td>예외 검토와 최종 결정</td></tr>
+<tr><th>상담</th><td>상황 요약, 사업 추천</td><td>공감, 복합 상황 판단</td></tr>
+<tr><th>연계</th><td>기관별 이력 정리, 일자리 동향 분석</td><td>기관·사람 네트워크</td></tr>
+<tr><th>검증</th><td>답변·문서 초안</td><td>원문 대조, 결과에 책임</td></tr>
+</tbody></table></div>
+
+<h3 style="margin-top:36px">위험과 대책</h3>
+<div class="tw rv" style="margin-top:10px"><table>
+<thead><tr><th>위험</th><th>내용</th><th>대책</th></tr></thead>
+<tbody>
+<tr><th>환각</th><td>틀린 금액·요건을 사실처럼 말함</td><td>공식 문서 근거 답변(RAG)과 출처 표시, 원문 대조</td></tr>
+<tr><th>개인정보 유출</th><td>민원인 정보가 외부 AI나 통합 시스템에서 유출</td><td>내부망 공통기반, 가명 처리, 최소 수집, 열람 기록 공개</td></tr>
+<tr><th>책임 소재</th><td>AI 판정으로 탈락하면 누구 책임인가</td><td>최종 결정은 공무원, 이유 기록, 이의신청 보장</td></tr>
+<tr><th>시스템 장애</th><td>통합할수록 한 번의 장애가 전체를 멈춤 (2025.9 국정자원 화재로 647개 시스템 중단)</td><td>이중화·재해복구, 원본 분산 저장, 수작업 대체 절차</td></tr>
+<tr><th>디지털 소외</th><td>온라인을 못 쓰는 사람이 혜택에서 밀려남</td><td>행정복지센터 대면 창구 유지, 쉬운 화면</td></tr>
+</tbody></table></div>
+
+<div class="grid g2" style="margin-top:22px">
+<div class="card rv"><h3>현장 공무원의 실천 원칙</h3><ul class="dot">
+<li>개인정보는 외부 AI에 넣지 않는다</li>
+<li>숫자는 원문으로 확인한다</li>
+<li>AI가 썼다고 밝힌다</li>
+<li>결정은 내가 한다 – AI는 추천까지</li>
+<li>AI를 못 쓰는 사람을 먼저 생각한다</li>
+</ul></div>
+<div class="card rv"><h3>복지 공무원 지망생으로서</h3><p>"AI가 판정했으니 탈락"이라고 말하는 공무원이 되지 않겠습니다. AI로 덜어낸 시간을 청년 상담과 위기가구 발굴에 쓰고, 판정 이유를 설명하고 이의를 들어 주는 일은 사람이 맡아야 합니다.</p><p class="note">모든 것이 자동화될수록, 사람이 있는 창구의 가치는 더 커집니다.</p></div>
+</div>
+</div></section>
+
+<!-- 자료 -->
+<section id="files"><div class="wrap">
+<p class="kick">자료</p>
+<h2>포트폴리오 자료</h2>
+<div class="grid g3">
+<a class="card item rv" href="slides.html"><b>발표 웹슬라이드 12장</b><span>정책 소개 → 문제 → AI 활용 → 미래·제안. 숫자·막대·단계가 움직이는 발표자료</span><i>열기 →</i></a>
+<div class="card item off rv"><b>에이전트 지침서</b><span>'청년 취업지원 길잡이' 역할·할 일·하지 말 것·답변 형식</span><i>준비 중</i></div>
+<div class="card item off rv"><b>AI 활용 일지</b><span>오류 수정 사례, 위험과 대책, AI의 미래에 대한 나의 관점</span><i>준비 중</i></div>
+</div>
+</div></section>
+
+<!-- 출처 -->
+<section id="refs"><div class="wrap">
+<p class="kick">출처</p>
+<h2>주요 근거 자료</h2>
+<p class="lead">금액·인원·요건은 아래 공식 자료를 우선으로 확인했습니다. 2027년 내용은 정부 예산안·계획 기준이라 바뀔 수 있습니다.</p>
+<ol class="src">
+<li><a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19843">고용노동부, 「청년 예산 언박싱 2027」(2026.8.28)</a></li>
+<li><a href="https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20024">고용노동부, 청년일자리 회복 추진 가속화(2026.9.30)</a></li>
+<li><a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19309">고용노동부, 청년 3만 명 국민취업지원제도 추가 모집(2026.4.28)</a></li>
+<li><a href="https://www.moel.go.kr/news/cardinfo/view.do?bbs_seq=20261000161">고용노동부 카드뉴스, 청년첫취업지원제도 안내(2026.10.6)</a></li>
+<li><a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20166">고용노동부, 청년도전·성장 우수사례(2026.10.29)</a></li>
+<li><a href="https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/promotion/1309561_1118.html">복지로, 2026년 청년일자리도약장려금 한눈에 알아보기</a></li>
+<li><a href="https://www.moel.go.kr/local/seongnam/news/reportexplan/view.do?bbs_seq=20261100350">고용노동부 성남지청, 지역·청년 고용협력 워크숍(2026.11.11)</a></li>
+<li><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148973756">정책브리핑, 행정서비스 1658개 서류 간소화</a></li>
+<li><a href="https://m.korea.kr/news/policyNewsView.do?newsId=148956160">정책브리핑, 혜택알리미 서비스 본격 운영</a></li>
+<li><a href="https://eiec.kdi.re.kr/policy/materialView.do?num=284804">KDI 경제정보센터, "몰라서 놓치는 청년 정책, 이제 그만!"(2026.7.28)</a></li>
+<li><a href="https://smartcity.go.kr/wp-content/uploads/2026/03/안건1대한민국인공지능행동계획인공지능기본계획20262028.pdf">국가인공지능전략위원회, 인공지능 기본계획(2026~2028)</a></li>
+<li><a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=282791">「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」</a></li>
+<li><a href="https://eiec.kdi.re.kr/policy/materialView.do?num=286499">KDI 경제정보센터, 공무원의 AI 활용 직접개발 확산 방안(2026.9.8)</a></li>
+<li><a href="https://dept.seongnam.go.kr/youth">성남청년다해(성남청년정보플랫폼)</a></li>
+</ol>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+<p class="slogan">AI가 확인하고, 데이터가 연결하고,<br><em>사람은 청년 곁에 선다</em></p>
+<small>정보가 청년을 따라가는 행정 · 허욱 · 가천대학교 AI활용 행정세미나</small>
+</div></footer>
+
+<script>
+(function(){
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function count(el){
+    var to=+el.getAttribute('data-to'),suf=el.getAttribute('data-suf')||'',grp=el.getAttribute('data-grp')==='1';
+    function fmt(n){n=Math.round(n);return (grp?n.toLocaleString('ko-KR'):String(n))+suf}
+    if(reduce){el.textContent=fmt(to);return}
+    var t0=null,dur=1400;
+    function step(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/dur);el.textContent=fmt(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)}
+    el.textContent=fmt(0);requestAnimationFrame(step);
+  }
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)||reduce){els.forEach(function(e){e.classList.add('on')});document.querySelectorAll('.cnt').forEach(count);return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;
+    e.target.classList.add('on');
+    e.target.querySelectorAll('.cnt').forEach(count);
+    io.unobserve(e.target);
+  })},{threshold:.15});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
